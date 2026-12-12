@@ -15,6 +15,6 @@ loginBtn.addEventListener("click", function(){
 googleBtn.addEventListener("click", function(){
   let provider = new GoogleAuthProvider();
   signInWithPopup(auth, provider)
-  .then(function(){ window.location.replace("dashboard.html"); })
+  .then(function(){ window.location.replace("../../dashboard.html"); })
   .catch(function(error){ alert(error.message); });
 });
