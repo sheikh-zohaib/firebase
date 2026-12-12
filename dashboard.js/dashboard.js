@@ -8,5 +8,5 @@ onAuthStateChanged(auth, function(user){
 
 let logoutBtn = document.getElementById("logoutBtn");
 logoutBtn.addEventListener("click", function(){
-  signOut(auth).then(function(){ window.location.replace("index.html"); });
+  signOut(auth).then(function(){ window.location.replace("../../index.html") });
 });
