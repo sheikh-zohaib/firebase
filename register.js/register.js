@@ -8,6 +8,6 @@ btn.addEventListener("click", function(){
   let password = document.getElementById("password").value;
   createUserWithEmailAndPassword(auth, email, password)
 
-   .then(function(){ alert("Account Ban Gaya"); window.location.replace("index.html"); })
+   .then(function(){ alert("Account Ban Gaya");  window.location.replace("../../index.html"); })
   .catch(function(error){ alert(error.message); });
 });
