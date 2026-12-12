@@ -1,3 +1,4 @@
+import { auth } from "../../firebase.js";
 import { initializeApp } from "https://www.gstatic.com/firebasejs/13.5.0/firebase-app.js";
 import { getAuth } from "https://www.gstatic.com/firebasejs/13.5.0/firebase-auth.js";
 const firebaseConfig = {
