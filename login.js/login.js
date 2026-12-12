@@ -8,7 +8,7 @@ loginBtn.addEventListener("click", function(){
   let email = document.getElementById("email").value;
   let password = document.getElementById("password").value;
   signInWithEmailAndPassword(auth, email, password)
-  .then(function(){ window.location.replace("dashboard.html"); })
+  .then(function(){ window.location.replace("../../dashboard.html"); })
   .catch(function(error){ alert(error.message); });
 });
 
