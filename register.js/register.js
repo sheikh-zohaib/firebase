@@ -1,4 +1,4 @@
-import { auth } from "./firebase.js";
+import { auth } from "../../firebase.js";
 import { createUserWithEmailAndPassword } from "https://www.gstatic.com/firebasejs/13.5.0/firebase-auth.js";
 let btn = document.getElementById("registerBtn");
 
